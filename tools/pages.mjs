@@ -1,6 +1,6 @@
 // بيعمل صفحة لكل قسم وخريطة الموقع من أصناف index.html. بعد أي تعديل: node tools/pages.mjs
 import fs from 'fs';
-const SITE='https://alwaadeg.netlify.app/';
+const SITE='https://mo7amedrabee333-code.github.io/';
 const P=[
 ['mugs','مجات جملة','مجات جملة للمحلات: قطط وورد وكرز وفيونكات وآيس كوفي بغطا وشاليمو.'],
 ['glass-cups','كوبايات إزاز جملة','كوبايات إزاز جملة للمحلات بأشكال وألوان مختلفة.'],
@@ -42,7 +42,7 @@ body{padding-bottom:0}.crumb{font-weight:700}#list img{height:auto}@media(max-wi
 </head>
 <body>
 <header><a href="./" aria-label="شركة الوعد"><img src="img/logo.webp" alt="AlWaad import &amp; export"></a>
-<nav><a href="./#products">كل المنتجات</a><a href="#contact">كلمنا</a></nav></header>
+<nav><a href="./#products">المنتجات</a><a href="#contact">كلمنا</a></nav></header>
 <main><section class="band"><div class="in">
 <div class="head"><p class="crumb"><a href="./">الرئيسية</a> › ${t}</p><h1>${t}</h1><p>${d}</p><p>جملة بس، أقل كمية كرتونة، والشحن لكل المحافظات.</p></div>
 <div id="list">${L.map(([id,,n,x,g,k],i)=>`<article><img src="img/${g[0]}.webp" alt="${e(n)}" width="540" height="540" ${i>1?'loading="lazy"':''} decoding="async"><h2 class="nm">${n}</h2><p>${x}${k?` <span class="code">كود <bdi>${k}</bdi></span>`:''}${pack[id]?`<br>${pack[id]===1?'الطقم في كرتونة لوحده':`الكرتونة ${pack[id]} ${set(n)?'طقم':'قطعة'}`}`:''}</p><a class="btn" href="${wa(`السلام عليكم، أنا تاجر وعايز أستفسر عن ${n}${k?` (كود ${k})`:''} بالجملة.`)}">اسأل على الواتساب</a></article>`).join('\n')}</div>
