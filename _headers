@@ -1,2 +1,6 @@
 /img/*
   Cache-Control: public,max-age=604800
+/lens1/vision*
+  Cache-Control: public,max-age=604800
+/lens1/model.tflite
+  Cache-Control: public,max-age=604800
